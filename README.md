@@ -18,6 +18,24 @@ Safqa is a broker's CRM for the phone. From the app you can:
 - A rates screen for reference figures, and an AI screen for quick lookups.
 - Import existing data, and share or export records from the app.
 
+## Screenshots
+
+Design screens the app was built to (not photos of a phone in hand), in app order.
+
+<p align="center">
+  <img src="docs/screenshots/01-home.png" alt="Home" width="240" />
+  <img src="docs/screenshots/02-properties.png" alt="Properties" width="240" />
+  <img src="docs/screenshots/03-property.png" alt="Property" width="240" />
+</p>
+<p align="center">
+  <img src="docs/screenshots/04-add-property.png" alt="Add property" width="240" />
+  <img src="docs/screenshots/05-clients.png" alt="Clients" width="240" />
+  <img src="docs/screenshots/07-deals.png" alt="Deals" width="240" />
+</p>
+<p align="center">
+  <img src="docs/screenshots/13-home-dark.png" alt="Home, dark theme" width="240" />
+</p>
+
 ## Install
 
 1. Open the [Releases](../../releases) page and download `Safqa-1.5.apk`.
