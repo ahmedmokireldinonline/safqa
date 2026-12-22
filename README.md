@@ -52,3 +52,12 @@ Design screens the app was built to (not photos of a phone in hand), in app orde
 
 - APK download only. The source code is not published.
 - Developed by Ahmed El Sayed
+
+## More apps
+
+Everything I build is on my GitHub profile: [github.com/ahmedmokireldinonline](https://github.com/ahmedmokireldinonline)
+
+- [Call Book](https://github.com/ahmedmokireldinonline/call-book) - Contacts app that reads the Truecaller name for a number and keeps your notes, tasks and reminders.
+- [Hisabaty](https://github.com/ahmedmokireldinonline/hisabaty) - Turns bank and InstaPay SMS into financial reports, plus ride earnings from the driver apps.
+- [ID Extractor](https://github.com/ahmedmokireldinonline/id-extractor-android) - Collects Facebook IDs from commenters, reactors and group members.
+- [MADAR](https://github.com/ahmedmokireldinonline/madar) - A one-thumb arcade game for Android.
