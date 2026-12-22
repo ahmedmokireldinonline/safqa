@@ -36,11 +36,11 @@ Design screens the app was built to (not photos of a phone in hand), in app orde
   <img src="docs/screenshots/13-home-dark.png" alt="Home, dark theme" width="240" />
 </p>
 
-## Install
+## Get the app
 
-1. Open the [Releases](../../releases) page and download `Safqa-1.5.apk`.
-2. On the phone, open the downloaded file. Android asks whether to allow installs from this app (the browser or Files app): allow it, then tap **Install**.
-3. If Play Protect shows a warning about an unknown app, choose **Install anyway**.
+This page is the app's home: what it does, screenshots and release notes. There is no APK here to download.
+
+The app is licensed per device. Message me on WhatsApp (+20 101 202 5650) and I will send a licensed copy with a serial for your device.
 
 ## Permissions
 
@@ -50,7 +50,7 @@ Design screens the app was built to (not photos of a phone in hand), in app orde
 
 ## Notes
 
-- APK download only. The source code is not published.
+- The source code is not published.
 - Developed by Ahmed El Sayed
 
 ## More apps
